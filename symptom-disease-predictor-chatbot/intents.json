@@ -1,0 +1,185 @@
+{
+    "intents": [
+      {
+        "tag": "cold_symptoms",
+        "patterns": [
+          "I have a runny nose",
+          "Sneezing a lot lately",
+          "Feeling a bit congested",
+          "I think I caught a cold",
+          "My throat is scratchy and I'm sneezing",
+          "I have a sore throat and a stuffy nose",
+          "I feel congested and have a cough"
+        ],
+        "responses": [
+          "Sounds like you might have a cold. Stay hydrated and rest!",
+          "It could be a common cold. You may want to take vitamin C and stay warm."
+        ]
+      },
+      {
+        "tag": "flu_symptoms",
+        "patterns": [
+          "I'm having chills and body aches",
+          "High fever and tiredness",
+          "Cough, fever, and fatigue",
+          "I feel very weak and have a fever",
+          "Flu-like symptoms",
+          "Muscle aches and sore throat",
+          "Extreme fatigue and headaches"
+        ],
+        "responses": [
+          "You might have the flu. Please consult a doctor if symptoms persist.",
+          "Flu symptoms detected. Rest well and monitor your temperature."
+        ]
+      },
+      {
+        "tag": "covid_symptoms",
+        "patterns": [
+          "Loss of taste and smell",
+          "Dry cough and fever",
+          "Difficulty breathing and coughing",
+          "I'm feeling tired and can't smell anything",
+          "I might have COVID",
+          "I'm feeling weak and short of breath",
+          "I have a sore throat and fatigue"
+        ],
+        "responses": [
+          "These symptoms could be related to COVID-19. Please get tested and isolate.",
+          "COVID-19 symptoms detected. Seek medical advice and consider testing."
+        ]
+      },
+      {
+        "tag": "allergy_symptoms",
+        "patterns": [
+          "Itchy eyes and sneezing",
+          "I think it's pollen season",
+          "Runny nose and watery eyes",
+          "Allergic reaction",
+          "My allergies are acting up",
+          "I have itchy skin and a rash",
+          "My nose is stuffed up and my eyes are red"
+        ],
+        "responses": [
+          "Sounds like seasonal allergies. Antihistamines may help.",
+          "Allergy symptoms detected. Try avoiding allergens and consult a doctor if needed."
+        ]
+      },
+      {
+        "tag": "stomach_issues",
+        "patterns": [
+          "I'm feeling nauseous",
+          "My stomach hurts",
+          "Vomiting and diarrhea",
+          "I think I have food poisoning",
+          "Stomach cramps and bloating",
+          "I have an upset stomach",
+          "Diarrhea and stomach pain"
+        ],
+        "responses": [
+          "It could be a stomach issue. Drink fluids and avoid heavy foods.",
+          "Stomach symptoms detected. Monitor your condition and consider medical attention."
+        ]
+      },
+      {
+        "tag": "headache",
+        "patterns": [
+          "I have a headache",
+          "My head is pounding",
+          "Throbbing pain in my head",
+          "Light hurts my eyes and I have a headache",
+          "Migraine symptoms",
+          "My head feels heavy and I’m sensitive to sound",
+          "I have a tension headache"
+        ],
+        "responses": [
+          "Try to rest in a quiet, dark room. Over-the-counter pain relievers may help.",
+          "Headache symptoms detected. Stay hydrated and relax if possible."
+        ]
+      },
+      {
+        "tag": "chest_pain",
+        "patterns": [
+          "I have chest pain",
+          "My chest feels tight",
+          "I feel pressure in my chest",
+          "Sharp pain in my chest",
+          "I'm having difficulty breathing and chest pain"
+        ],
+        "responses": [
+          "Chest pain can be serious. Seek medical attention immediately, especially if accompanied by shortness of breath.",
+          "It could be related to a heart issue or other serious conditions. Consult a healthcare provider."
+        ]
+      },
+      {
+        "tag": "dizziness",
+        "patterns": [
+          "I feel dizzy",
+          "I'm lightheaded",
+          "I feel like I might faint",
+          "I'm having trouble balancing",
+          "Dizziness and nausea"
+        ],
+        "responses": [
+          "Dizziness can be caused by dehydration, low blood pressure, or other factors. Sit down and rest.",
+          "If dizziness persists, it’s important to consult a doctor to rule out serious causes."
+        ]
+      },
+      {
+        "tag": "fatigue",
+        "patterns": [
+          "I'm feeling very tired",
+          "I'm exhausted all the time",
+          "No matter how much I sleep, I feel tired",
+          "I can't get enough rest",
+          "Fatigue and lack of energy"
+        ],
+        "responses": [
+          "Fatigue could be caused by various factors, including stress, lack of sleep, or medical conditions. Try to rest more.",
+          "Persistent fatigue may require medical evaluation, especially if it's accompanied by other symptoms."
+        ]
+      },
+      {
+        "tag": "back_pain",
+        "patterns": [
+          "My back hurts",
+          "I'm experiencing lower back pain",
+          "I have sharp pain in my back",
+          "I feel stiffness in my back",
+          "Back pain and muscle tension"
+        ],
+        "responses": [
+          "Back pain can be caused by poor posture or muscle strain. Try stretching or resting.",
+          "If back pain is severe or lasts for more than a few days, consider seeing a doctor."
+        ]
+      },
+      {
+        "tag": "skin_rash",
+        "patterns": [
+          "I have a rash on my skin",
+          "My skin is itchy and red",
+          "I think I have hives",
+          "I have a rash on my face",
+          "Itchy skin and rash"
+        ],
+        "responses": [
+          "A rash can be caused by allergies, infections, or other conditions. Keep an eye on it and consult a doctor if needed.",
+          "Rash symptoms detected. Avoid scratching and consider seeing a dermatologist."
+        ]
+      },
+      {
+        "tag": "swollen_lymph_nodes",
+        "patterns": [
+          "My lymph nodes are swollen",
+          "I have a lump in my neck",
+          "My neck feels swollen and tender",
+          "I have swollen glands",
+          "Swelling in the armpit or groin"
+        ],
+        "responses": [
+          "Swollen lymph nodes could be a sign of infection or another condition. Seek medical advice for proper diagnosis.",
+          "Lymph node swelling should be monitored. Consult a healthcare provider if the swelling persists."
+        ]
+      }
+    ]
+  }
+  
